@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="banner.jpg"
+    src="banner-github.jpg"
     width="100%"
     alt="Yassine DARIF - AI/ML Engineer"
   />
